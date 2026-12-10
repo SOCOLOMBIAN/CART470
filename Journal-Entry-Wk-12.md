@@ -6,14 +6,14 @@ On the other side, we went to Nadia's studio to pick up the cermic bends that we
 
 
 For the color we decidec to work with this shade since it will align with Nadia asthethic and cermic beads.
-![color](./images/expo.png)
-![color](./images/ceramic.png)
+![color](./images/color.png)
+![color](./images/cermic.png)
 
 
 
 Final scanner for presentation
-![scanner](./images/.png)
-![scanner](./images/.png)
+![scanner](./images/expo.png)
+![scanner](./images/ceramic.png)
 
 
 
